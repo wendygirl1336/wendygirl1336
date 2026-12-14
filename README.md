@@ -19,7 +19,7 @@
 - **품질 개선:** 공통 API 클라이언트, 개인정보 보호, 접근성 개선 및 화면별 지연 로딩
 - **테스트·협업:** 데모 모드 분리, 통합 QA 및 검증 문서 작성, Issue·PR 기반 협업
 
-`React` `Vite` `JavaScript` `Chart.js` `Figma`
+`React` `Vite` `JavaScript` `Figma`
 
 [Repository](https://github.com/dmu-loan/campus-loan) · [작성한 PR](https://github.com/dmu-loan/campus-loan/pulls?q=is%3Apr+author%3Awendygirl1336) · [Figma](https://www.figma.com/design/U1mpPhUMA6jHK16Lz607kM/%EB%B9%8C%EB%A0%A4%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4?node-id=0-1) · [서비스](https://dmu-loan.duckdns.org)
 
@@ -33,6 +33,9 @@
 
 - **제안서 작성:** 프로젝트 아이디어와 서비스 제안 내용 정리 및 문서 수정
 - **코드 검증:** 팀에서 구현한 코드 검토 및 검증 참여
+
+<sub>프로젝트 사용 기술</sub>  
+`React` `Vite` `JavaScript` `Python` `pandas` `OpenAI API` `Supabase` `PostgreSQL` `Vercel`
 
 [Repository](https://github.com/oreum-welfare/oreum) · [제안서 작업 PR](https://github.com/oreum-welfare/oreum/pull/9) · [시연 서비스](https://oreum-theta.vercel.app)
 
