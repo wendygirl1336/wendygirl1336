@@ -76,7 +76,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
-  <img src="./assets/skills-light.svg" width="760" alt="Languages: C, C++, Java, Kotlin, JavaScript, Python. Frontend: HTML, CSS, React, Vite, React Router, Chart.js. Backend and Data: Spring Boot, Jakarta Servlet, Apache Tomcat, MySQL, PostgreSQL, H2, pandas, openpyxl. Mobile and System: Android, Jetpack Compose, Linux, Arduino. Build and CI/CD: Gradle, npm, Node.js, ESLint, GitHub Actions, Render. Tools and Collaboration: Git, GitHub, Figma, Notion, IntelliJ IDEA, VS Code, Android Studio.">
+  <img src="./assets/skills-light.svg" width="760" alt="LANGUAGES: C, C++, Java, Kotlin, JavaScript, Python. FRONTEND: HTML, CSS, React, Vite, React Router, Chart.js. BACKEND &amp; DATABASE: Spring Boot, Servlet, Tomcat, MySQL, PostgreSQL, H2. PLATFORMS &amp; SYSTEM: Android, Jetpack Compose, Linux, Ubuntu, Arduino, Unity. BUILD &amp; CI/CD: Gradle, npm, Node.js, ESLint, GitHub Actions, Render. DATA &amp; ANALYSIS: pandas, openpyxl, Jupyter Notebook, Anaconda. IDE &amp; EDITORS: IntelliJ IDEA, VS Code, Android Studio, Eclipse. COLLABORATION: Git, GitHub, Figma, Notion.">
 </picture>
 
 <br>
