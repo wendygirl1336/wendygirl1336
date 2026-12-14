@@ -76,11 +76,13 @@
 
 <sub>학습 및 프로젝트 사용 경험</sub>
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-grid-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-grid-light.svg">
-  <img src="./assets/tech-stack-grid-light.svg" width="760" alt="LANGUAGES: C, C++, Java, Kotlin, JavaScript, TypeScript, Python. FRONTEND: HTML, CSS, React, Vite, React Router. BACKEND: Spring Boot, Node.js, Servlet, Tomcat. DATABASE &amp; DATA: MySQL, PostgreSQL, pandas, Jupyter Notebook. MOBILE &amp; SYSTEM: Android, Jetpack Compose, Linux, Ubuntu, Arduino. DEVELOPMENT &amp; COLLABORATION: Git, GitHub, GitHub Actions, Gradle, Figma.">
+  <img src="./assets/tech-stack-grid-light.svg" width="97%" alt="LANGUAGES: C, C++, Java, Kotlin, JavaScript, TypeScript, Python. FRONTEND: HTML, CSS, React, Vite, React Router. BACKEND: Spring Boot, Node.js, Servlet, Tomcat. DATABASE &amp; DATA: MySQL, PostgreSQL, pandas, Jupyter Notebook. MOBILE &amp; SYSTEM: Android, Jetpack Compose, Linux, Ubuntu, Arduino. DEVELOPMENT &amp; COLLABORATION: Git, GitHub, GitHub Actions, Gradle, Figma.">
 </picture>
+</p>
 
 <br>
 
