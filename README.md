@@ -54,15 +54,11 @@
 
 ## 02 · Tech Stack
 
-<sub>학습 및 프로젝트에서 사용한 기술과 도구</sub>
-
-| Category | Technologies |
-| :-- | :-- |
-| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,java,kotlin,js,py&amp;theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,java,kotlin,js,py&amp;theme=light"><img src="https://skillicons.dev/icons?i=c,java,kotlin,js,py&amp;theme=light" height="36" alt="C · Java · Kotlin · JavaScript · Python"></picture><br><sub>C · Java · Kotlin · JavaScript · Python</sub> |
-| **Web** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,vite,spring&amp;theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,vite,spring&amp;theme=light"><img src="https://skillicons.dev/icons?i=html,css,react,vite,spring&amp;theme=light" height="36" alt="HTML · CSS · React · Vite · Spring Boot"></picture><br><sub>HTML · CSS · React · Vite · Spring Boot</sub> |
-| **Mobile / System** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,linux,arduino&amp;theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio,linux,arduino&amp;theme=light"><img src="https://skillicons.dev/icons?i=androidstudio,linux,arduino&amp;theme=light" height="36" alt="Android · Jetpack Compose · Linux · Arduino"></picture><br><sub>Android · Jetpack Compose · Linux · Arduino</sub> |
-| **Database** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&amp;theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&amp;theme=light"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=light" height="36" alt="MySQL · H2"></picture><br><sub>MySQL · H2</sub> |
-| **Tools** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,figma,notion&amp;theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,figma,notion&amp;theme=light"><img src="https://skillicons.dev/icons?i=git,github,figma,notion&amp;theme=light" height="36" alt="Git · GitHub · Figma · Notion"></picture><br><sub>Git · GitHub · Figma · Notion</sub> |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+  <img src="./assets/skills-light.svg" width="760" alt="Languages: C, Java, Kotlin, JavaScript, Python. Web: HTML, CSS, React, Vite, Spring Boot. Mobile, system and data: Android, Jetpack Compose, Linux, Arduino, MySQL, H2. Tools: Git, GitHub, Figma, Notion.">
+</picture>
 
 <br>
 
@@ -87,11 +83,9 @@
 </picture>
 </p>
 
-<sub>GitHub 공개 활동을 바탕으로 자동 생성되는 통계 및 연속 기여 기록입니다. 언어 분포는 저장소 기준이며 숙련도를 의미하지 않습니다.</sub>
-
 [작성한 Pull Requests](https://github.com/pulls?q=is%3Apr+author%3Awendygirl1336) · [GitHub 활동 기록](https://github.com/wendygirl1336#year-list-container)
 
 <p align="right"><sub>Last updated · 2026.12.14</sub></p>
 
 <!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat icon is a profile-only illustration. -->
-<!-- Skill Icons: tandpfun/skill-icons. Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
+<!-- Skill Icons: tandpfun/skill-icons (MIT, embedded in local SVG assets). Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
