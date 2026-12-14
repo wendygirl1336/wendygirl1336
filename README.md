@@ -79,13 +79,19 @@
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github" width="48%" alt="Top languages in public repositories">
 </picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;ring=8DB6A2&amp;fire=8DB6A2&amp;currStreakLabel=A9C6B5&amp;dates=9DA7B3&amp;stroke=30363D&amp;sideNums=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideLabels=C9D1D9&amp;border_radius=6&amp;card_width=700&amp;card_height=155&amp;timezone=Asia%2FSeoul">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=700&amp;card_height=155&amp;timezone=Asia%2FSeoul">
+  <img src="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=700&amp;card_height=155&amp;timezone=Asia%2FSeoul" width="97%" alt="GitHub Streak — total contributions, current streak, longest streak">
+</picture>
 </p>
 
-<sub>GitHub 공개 활동을 바탕으로 자동 생성되는 통계입니다. 언어 분포는 저장소 기준이며 숙련도를 의미하지 않습니다.</sub>
+<sub>GitHub 공개 활동을 바탕으로 자동 생성되는 통계 및 연속 기여 기록입니다. 언어 분포는 저장소 기준이며 숙련도를 의미하지 않습니다.</sub>
 
 [작성한 Pull Requests](https://github.com/pulls?q=is%3Apr+author%3Awendygirl1336) · [GitHub 활동 기록](https://github.com/wendygirl1336#year-list-container)
 
 <p align="right"><sub>Last updated · 2026.12.14</sub></p>
 
 <!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat icon is a profile-only illustration. -->
-<!-- Skill Icons: tandpfun/skill-icons. Activity: vn7n24fzkq/github-profile-summary-cards. -->
+<!-- Skill Icons: tandpfun/skill-icons. Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
