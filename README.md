@@ -80,4 +80,4 @@
 
 <p align="right"><sub>Last updated · 2026.12.14</sub></p>
 
-<!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (oreum-web/public/favicon.svg). NeoCat icon is a profile-only illustration. -->
+<!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat icon is a profile-only illustration. -->
