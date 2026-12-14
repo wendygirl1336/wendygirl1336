@@ -70,18 +70,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wendygirl1336&amp;theme=github_dark">
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wendygirl1336&amp;theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wendygirl1336&amp;theme=github" width="48%" alt="GitHub Stats — commits, pull requests, issues and other public activity">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wendygirl1336&amp;theme=github" width="32%" alt="GitHub Stats — commits, pull requests, issues and other public activity">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github_dark">
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github" width="48%" alt="Top languages in public repositories">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wendygirl1336&amp;theme=github" width="32%" alt="Top languages in public repositories">
 </picture>
-<br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;ring=8DB6A2&amp;fire=8DB6A2&amp;currStreakLabel=A9C6B5&amp;dates=9DA7B3&amp;stroke=30363D&amp;sideNums=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideLabels=C9D1D9&amp;border_radius=6&amp;card_width=350&amp;card_height=155&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=350&amp;card_height=155&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul">
-  <img src="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=350&amp;card_height=155&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul" width="48%" alt="GitHub — total contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;ring=8DB6A2&amp;fire=8DB6A2&amp;currStreakLabel=A9C6B5&amp;dates=9DA7B3&amp;stroke=30363D&amp;sideNums=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideLabels=C9D1D9&amp;border_radius=6&amp;card_width=340&amp;card_height=200&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=340&amp;card_height=200&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul">
+  <img src="https://streak-stats.demolab.com/?user=wendygirl1336&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;ring=56846E&amp;fire=56846E&amp;currStreakLabel=406952&amp;dates=57606A&amp;stroke=D0D7DE&amp;sideNums=24292F&amp;currStreakNum=24292F&amp;sideLabels=57606A&amp;border_radius=6&amp;card_width=340&amp;card_height=200&amp;hide_current_streak=true&amp;hide_longest_streak=true&amp;timezone=Asia%2FSeoul" width="32%" alt="GitHub — total contributions">
 </picture>
 </p>
 
