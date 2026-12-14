@@ -3,62 +3,81 @@
 동양미래대학교 컴퓨터소프트웨어공학과  
 <sub>2025.03 — 현재</sub>
 
+<br>
+
 ## 01 · Projects
 
-### 빌려드립니다
+### <img src="./assets/campus-loan.svg" width="30" alt="" align="top" /> 빌려드립니다
 
-<sub>2026.11 — 2026.12 · Frontend · 2인 팀</sub>
+<sub>2026.11 — 2026.12 &nbsp;·&nbsp; 2인 팀 &nbsp;·&nbsp; Frontend</sub>
 
-교내 물품 대여 신청, 승인, 반납 및 통계를 통합한 웹 서비스.
+교내 물품의 대여 신청부터 승인, 반납, 재고 및 이용 통계까지 하나의 웹 서비스로 통합한 물품 대여 관리 시스템입니다. **프론트엔드 설계 및 구현을 담당했습니다.**
 
-Figma UI 설계 · 학생 및 관리자 화면 개발 · API 연동 및 테스트
+- **UI/UX:** Figma 기반 화면 설계, 학생용 모바일 웹과 관리자용 데스크톱 웹 구현
+- **학생 화면:** 물품 조회·대여 신청, 운영시간 및 당직자 연락 기능 연동
+- **관리자 화면:** 로그인·세션 처리, 대여 승인·반납, 재고·운영 정책·이용 통계 API 연동
+- **품질 개선:** 공통 API 클라이언트, 개인정보 보호, 접근성 개선 및 화면별 지연 로딩
+- **테스트·협업:** 데모 모드 분리, 통합 QA 및 검증 문서 작성, Issue·PR 기반 협업
 
-[Repository ↗](https://github.com/dmu-loan/campus-loan) · [작성 PR ↗](https://github.com/dmu-loan/campus-loan/pulls?q=is%3Apr+author%3Awendygirl1336) · [서비스 ↗](https://dmu-loan.duckdns.org)
+`React` `Vite` `JavaScript` `Chart.js` `Figma`
 
----
-
-### 오름 <sub>OREUM</sub>
-
-<sub>2026 · 3인 팀</sub>
-
-AI 기반 복지 절벽 탐지 및 자립경로 시뮬레이터.
-
-아이디어 제안서 작성 · 코드 검증
-
-[Repository ↗](https://github.com/wendygirl1336/oreum) · [시연 서비스 ↗](https://oreum-theta.vercel.app)
+[Repository](https://github.com/dmu-loan/campus-loan) · [작성한 PR](https://github.com/dmu-loan/campus-loan/pulls?q=is%3Apr+author%3Awendygirl1336) · [Figma](https://www.figma.com/design/U1mpPhUMA6jHK16Lz607kM/%EB%B9%8C%EB%A0%A4%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4?node-id=0-1) · [서비스](https://dmu-loan.duckdns.org)
 
 ---
 
-### NeoCat
+### <img src="./assets/oreum.svg" width="30" alt="" align="top" /> 오름 <sub>OREUM</sub>
 
-<sub>2026.11 · IoT · 2인 팀</sub>
+<sub>2026.12 &nbsp;·&nbsp; 3인 팀 &nbsp;·&nbsp; 제안서 작성 및 코드 검증</sub>
 
-주변 환경과 사용자 입력에 반응하는 인터랙티브 반려 로봇.
+소득이 늘어날 때 복지 혜택이 감소하여 실질 가처분소득이 줄어드는 구간을 탐지하는 AI 기반 자립경로 시뮬레이터입니다.
 
-센서 기반 감정 표현 · 자율주행 · IR 및 블루투스 제어
+- **제안서 작성:** 프로젝트 아이디어와 서비스 제안 내용 정리 및 문서 수정
+- **코드 검증:** 팀에서 구현한 코드 검토 및 검증 참여
+
+[Repository](https://github.com/oreum-welfare/oreum) · [제안서 작업 PR](https://github.com/oreum-welfare/oreum/pull/9) · [시연 서비스](https://oreum-theta.vercel.app)
+
+---
+
+### <img src="./assets/neocat.svg" width="30" alt="" align="top" /> NeoCat
+
+<sub>2026.11 &nbsp;·&nbsp; 2인 팀 &nbsp;·&nbsp; IoT / 제어 소프트웨어</sub>
+
+사용자의 터치와 주변 환경을 인식하고 감정 상태에 따라 움직임을 표현하는 Arduino 기반 인터랙티브 반려 로봇입니다.
+
+- **제어 알고리즘:** 내부 상태 변수 기반 감정·행동 결정 로직, 센서 입력 처리
+- **하드웨어 제어:** 센서·서보모터 통합 및 자율주행·장애물 감지 제어
+- **통합 및 검증:** 센서 간섭·핀 매핑·구동 문제 디버깅, IR 리모컨 및 블루투스 모니터링 통합 참여
+
+`Arduino` `C/C++` `IR` `Bluetooth`
+
+<br>
 
 ## 02 · Tech Stack
 
 <sub>학습 및 프로젝트 사용 경험 기준</sub>
 
-**Languages**　`C` `Java` `Kotlin` `JavaScript` `Python`
+| 영역 | 기술 |
+| :-- | :-- |
+| Languages | `C` `Java` `Kotlin` `JavaScript` `Python` |
+| Web | `HTML` `CSS` `React` `Vite` `Spring Boot` |
+| Mobile / System | `Android` `Jetpack Compose` `Linux` `Arduino` |
+| Database | `MySQL` `H2` |
+| Tools | `Git` `GitHub` `Figma` `Notion` |
 
-**Web**　`HTML` `CSS` `React` `Vite` `Spring Boot`
-
-**App / System**　`Android` `Compose` `Linux` `Arduino`
-
-**Data**　`MySQL` `H2`
-
-**Tools**　`Git` `GitHub` `Figma` `Notion`
+<br>
 
 ## 03 · GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/9CBDAB/wendygirl1336">
-  <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/3E6653/wendygirl1336">
-  <img src="https://ghchart.rshah.org/3E6653/wendygirl1336" alt="GitHub contribution graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img src="./assets/activity-light.svg" width="760" alt="대표 프로젝트 3개 · 빌려드립니다 작성 PR 40개 · 병합 PR 37개 (2026.12.14 기준)">
 </picture>
 
-<sub>공개 GitHub 활동 기록 · [활동 보기 ↗](https://github.com/wendygirl1336#year-list-container)</sub>
+<sub>2026.12.14 기준 · 빌려드립니다 저장소의 본인 작성 PR 집계 (자동 갱신 아님)</sub>
 
-<p align="right"><sub>Last updated · 2026.12</sub></p>
+[작성한 Pull Requests](https://github.com/pulls?q=is%3Apr+author%3Awendygirl1336) · [GitHub 활동 기록](https://github.com/wendygirl1336#year-list-container)
+
+<p align="right"><sub>Last updated · 2026.12.14</sub></p>
+
+<!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (oreum-web/public/favicon.svg). NeoCat icon is a profile-only illustration. -->
