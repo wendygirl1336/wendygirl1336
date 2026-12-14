@@ -54,10 +54,12 @@
 
 ## 02 · Tech Stack
 
+<sub>학습 및 프로젝트 사용 경험</sub>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
-  <img src="./assets/skills-light.svg" width="760" alt="Languages: C, Java, Kotlin, JavaScript, Python. Web: HTML, CSS, React, Vite, Spring Boot. Mobile, system and data: Android, Jetpack Compose, Linux, Arduino, MySQL, H2. Tools: Git, GitHub, Figma, Notion.">
+  <img src="./assets/skills-light.svg" width="760" alt="Languages: C, C++, Java, Kotlin, JavaScript, Python. Frontend: HTML, CSS, React, Vite, React Router, Chart.js. Backend and Data: Spring Boot, Jakarta Servlet, Apache Tomcat, MySQL, PostgreSQL, H2, pandas, openpyxl. Mobile and System: Android, Jetpack Compose, Linux, Arduino. Build and CI/CD: Gradle, npm, Node.js, ESLint, GitHub Actions, Render. Tools and Collaboration: Git, GitHub, Figma, Notion, IntelliJ IDEA, VS Code, Android Studio.">
 </picture>
 
 <br>
@@ -88,4 +90,4 @@
 <p align="right"><sub>Last updated · 2026.12.14</sub></p>
 
 <!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat icon is a profile-only illustration. -->
-<!-- Skill Icons: tandpfun/skill-icons (MIT, embedded in local SVG assets). Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
+<!-- Icons: tandpfun/skill-icons and devicons/devicon (embedded in local SVG assets). Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
