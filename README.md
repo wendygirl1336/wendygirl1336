@@ -50,6 +50,23 @@
 
 `Arduino` `C/C++` `IR` `Bluetooth`
 
+---
+
+### <img src="./assets/travelmap.svg" width="30" alt="" align="top" /> TravelMap
+
+<sub>2026.06 &nbsp;·&nbsp; 웹프론트엔드실습 기말 프로젝트</sub>
+
+한국관광공사 관광정보 Open API를 활용해 국내 관광지, 축제, 숙소, 맛집 등의 정보를 탐색할 수 있도록 구현한 여행 정보 웹 서비스입니다.
+
+- **공공데이터 연동:** 지역·카테고리별 관광정보, 키워드 검색 및 관광지 상세 조회
+- **위치 기반 탐색:** Geolocation API로 현재 위치를 확인하고 주변 관광지 조회
+- **사용자 경험:** 관심 관광지, 최근 검색어 및 최근 본 관광지를 LocalStorage에 저장
+- **화면 및 데이터 처리:** React 컴포넌트 기반 UI, 비동기 데이터 요청과 로딩·오류 상태 처리
+
+`React` `Vite` `JavaScript` `HTML` `CSS` `Open API`
+
+[Repository](https://github.com/wendygirl1336/TravelMap)
+
 <br>
 
 ## 02 · Tech Stack
@@ -88,5 +105,5 @@
 
 <p align="right"><sub>Last updated · 2026.12.14</sub></p>
 
-<!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat icon is a profile-only illustration. -->
+<!-- Project icons: campus-loan (frontend/public/img/logo.png); oreum (Chae102/Chae102/assets/oreum-logo.svg). NeoCat and TravelMap icons are profile-only illustrations. -->
 <!-- Icons: tandpfun/skill-icons and devicons/devicon (embedded in local SVG assets). Activity: vn7n24fzkq/github-profile-summary-cards; DenverCoder1/github-readme-streak-stats. -->
